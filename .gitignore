@@ -1,0 +1,10 @@
+# Local editor / tooling config
+.claude/
+
+# Dependencies (if ever added)
+node_modules/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log
